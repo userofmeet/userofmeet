@@ -13,7 +13,7 @@
 
 ## About Me
 
-M.Tech + Research Assistant at IIT Bombay, working in Analog & Mixed-Signal VLSI Design. Coming from an electronics and embedded systems background, now focused on IC design and analog circuits.
+M.Tech + Research Assistant at IIT Bombay, working in Analog Signal VLSI Design. Coming from an electronics and embedded systems background, now focused on IC design and analog circuits.
 
 <table>
   <tr>
