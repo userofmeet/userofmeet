@@ -26,7 +26,7 @@ M.Tech + Research Assistant at IIT Bombay, working in Analog & Mixed-Signal VLSI
   </tr>
   <tr>
     <td><strong>Interests</strong></td>
-    <td>Cycling, Cubing, Gaming, Trekking</td>
+    <td>Cycling, Gaming</td>
   </tr>
 </table>
 
