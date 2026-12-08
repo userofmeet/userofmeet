@@ -45,7 +45,7 @@ M.Tech + Research Assistant at IIT Bombay, working in Analog & Mixed-Signal VLSI
     <td>M.Tech, Electronic Systems</td>
     <td>Indian Institute of Technology Bombay</td>
     <td>2026 – 2029</td>
-    <td>—</td>
+    <td>9.33 / 10</td>
   </tr>
   <tr>
     <td>B.Tech, Electronics & Communication Engg.</td>
